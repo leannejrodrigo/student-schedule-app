@@ -8,7 +8,7 @@ A Flutter mobile app for students to view and search their weekly class schedule
 
 | Drawer Menu | Schedule View | Search |
 |---|---|---|
-| ![Drawer]({lib,assets,screenshots}/drawer.jpeg | ![Schedule](screenshots/schedule.jpeg) | ![Search](screenshots/search.jpeg) |
+| ![Drawer]({lib,assets,screenshots}/drawer.jpeg) | ![Schedule]({lib,assets,screenshots}/schedule.jpeg) | ![Search]({lib,assets,screenshots}/search.jpeg) |
 
 ---
 
